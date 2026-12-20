@@ -1,0 +1,148 @@
+body{
+      background-image: url(mansy-graphics-PTmF033naYc-unsplash.jpg);
+    background-size: cover;
+}
+.contactus{
+    position: relative;
+    left: 10%;
+    top: 150px;
+}
+.contactus h1{
+    font-family: Arial;
+}
+.contactus p{
+    font-family: Georgia;
+    font-size: 20px;
+}
+.submit{
+    position: relative;
+    left: 55%;
+    bottom: 40px;
+}
+.comment{
+    position: relative;
+    top: 130px;
+    left: 80px;
+    border: 2px solid black;
+    border-radius: 10px;
+    height: 100px;
+    width: 500px;
+    background-color: silver;
+}
+.number{
+    position: relative;
+    top: 110px;
+    height: 40px;
+    left: 80px;
+        width: 500px;
+   display: block; 
+   background-color: silver;
+   border-radius: 10px;
+   border: 2px solid black;
+}
+.email{
+    position: relative;
+    display: block;
+        width: 500px;
+    left: 80px;
+    top: 70px;
+    height: 40px;
+    border-radius: 10px;
+    border: 2px solid black;
+    background-color: silver;
+
+}
+.name{
+    display: block;
+    position: relative;
+        width: 500px;
+    height: 40px;
+    border: 2px solid black;
+    background-color: silver;
+     left: 80px;
+     top: 30px;
+      border-radius: 10px;
+}
+.bots{
+    display: block;
+    position: relative;
+    width: 160px;
+    height: 30px;
+    top: 140px;
+    left: 80px;
+     border-radius: 10px;
+      border: 2px solid black;
+    background-color: silver;
+    font-family: Verdana;
+    
+}
+.ps{
+    display: block;
+    position: relative;
+    font-size: 13px;
+    left: 60%;
+    top: 100px;
+}
+
+nav {
+    text-align: center;
+    font-size: 20px;
+    text-align: right;
+    font-family: arial;
+    margin: 30px;
+   border: 2px solid  transparent;
+   background: linear-gradient(black,   #101827) padding-box,
+   linear-gradient(90deg, blue,cyan)border-box;
+   border-radius: 15px;
+   width:  75%;
+   margin: auto;
+   margin-top: 13px ;
+   height: 49px;
+   padding: 10px;
+
+}
+.index{
+    position: relative;
+    right: 160px;
+    top: 11px;
+    text-decoration: none;
+     font-family: Georgia;
+     color: gray;
+   
+}
+
+.about{
+    position: relative;
+    right: 120px;
+       top: 11px;
+      text-decoration: none;
+      font-family: Georgia;
+       color: gray;
+}
+
+.contact{
+    position: relative;
+    right: 90px;
+       top: 11px;
+      text-decoration: none;
+       font-family: Georgia;
+        color: gray;
+}
+
+img{
+    position: relative;
+    height: 40px;
+    right: 94%;
+    bottom: 18px;
+}
+.icon h1 {
+    position: absolute;
+    top: 15px;
+    left: 280px;
+    margin: 0;
+    color: silver;
+    font-size: 20px;
+    top: 40px;
+    font-family: Arial;
+}
+
